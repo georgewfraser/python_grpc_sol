@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package sink;
+
+message IntList {
+  repeated int32 values = 1;
+}
+
+message RecordList {
+  repeated IntList records = 1;
+}
+
+message Ack {}
+
+service Sink {
+  rpc Push(RecordList) returns (Ack);
+}

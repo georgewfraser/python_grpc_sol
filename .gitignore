@@ -1,0 +1,20 @@
+# Python bytecode/cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Test and benchmark artifacts
+.pytest_cache/
+.benchmarks/
+.coverage
+htmlcov/
+
+# Tool caches
+.mypy_cache/
+.ruff_cache/
+
+# macOS
+.DS_Store
